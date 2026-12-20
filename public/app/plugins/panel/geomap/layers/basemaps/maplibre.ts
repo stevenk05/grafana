@@ -107,7 +107,8 @@ const maplibreLayer: MapLayerRegistryItem<Partial<MaplibreConfig>> = {
         .addTextInput({
           path: 'config.url',
           name: 'URL template',
-          description: 'URL to the styles.json file.',
+          description:
+            'URL to the styles.json file. The example Stadia Maps style, also used when this is empty, needs an API key or a registered domain outside localhost.',
           settings: {
             placeholder: defaultMaplibreConfig.url,
           },

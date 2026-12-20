@@ -539,7 +539,7 @@ The XYZ Tile layer is a map from a generic tile layer.
 
 The MapLibre Style Layer is a map defined using a MapLibre/Mapbox `style.json` URL. The style contains the URL to the tiles, layer definitions, and more. Typically, they're based on vector tiles as opposed to raster tiles.
 
-- **URL template** - Set a valid style URL. For example: `https://demotiles.maplibre.org/style.json`
+- **URL template** - Set a valid style URL. For example: `https://demotiles.maplibre.org/style.json`. If you leave it empty, Grafana uses a Stadia Maps style, which needs an API key or a registered domain outside `localhost`. Other style providers can have similar requirements.
 - **Public access token** - An API token for mapbox maps. Only works for `mapbox://` URLs. Refer to [mapbox access tokens documentation](https://docs.mapbox.com/help/dive-deeper/access-tokens/) for more information. In other cases, you might have to include the token in the URL. For example: `https://example.com/map/style.json?key=XXX`.
 
 ### Basemap layer options
